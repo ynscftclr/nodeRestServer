@@ -10,8 +10,8 @@ app.set('json spaces', 2);
 
 
 const dbConfig = {
-  user: "ECOM",
-  password: "S_ECOM",
+  user: "ECOMds",
+  password: "S_ECOMdsds",
   connectString: "narstb01.tm.turkcell.tgc:1521/NARSTB" 
 };
 
@@ -100,7 +100,8 @@ app.get('api/orders-db/:orderId', async (req, res) => {
 });
 
 const PORT = process.env.PORT || 3000;
-server.listen(PORT, () => {
+
+app.listen(PORT, () => {
   console.log(`Sunucu ${PORT} portunda çalışıyor`);
 });
 
